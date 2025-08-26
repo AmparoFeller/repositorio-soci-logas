@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Repositorio de experiencias de sociólogas en Chile · Entrevistas</title>
+  <meta name="description" content="Repositorio feminista y juvenil de experiencias de sociólogas en Chile." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --morado:#8e44ad;
+      --morado-light:#c39bd3;
+      --morado-dark:#5b2c6f;
+      --rosa:#eb609a;
+      --bg:#fff;
+      --fg:#222;
+      --card:#faf7fb;
+      --border:#e2d4ec;
+    }
+    body{margin:0;padding:0;font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+    header{background:var(--morado);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+    .topbar{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1rem}
+    .brand{font-weight:800;font-size:1.2rem;letter-spacing:.5px}
+    nav a{color:#fff;text-decoration:none;margin-left:1rem;font-weight:600}
+    nav a:hover{color:var(--rosa)}
+    .hero{padding:3rem 1rem;text-align:center;background:linear-gradient(135deg,var(--morado-dark),var(--rosa));color:#fff}
+    .hero h1{font-size:2.2rem;margin:0 0 1rem 0;font-weight:800}
+    .hero p{max-width:650px;margin:0 auto;font-size:1.1rem}
+    .tabs{max-width:1100px;margin:2rem auto;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+    .tab{padding:.7rem 1.3rem;border-radius:30px;background:var(--card);border:2px solid var(--morado-light);cursor:pointer;font-weight:600;color:var(--morado-dark);transition:.2s}
+    .tab.active,.tab:hover{background:var(--morado);color:#fff;border-color:var(--morado)}
+    .container{max-width:1100px;margin:0 auto;padding:1rem;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1rem;margin:1rem 0;box-shadow:0 4px 8px rgba(0,0,0,.05)}
+    .card h2{margin:.2rem 0;font-size:1.3rem;color:var(--morado-dark)}
+    .card p{font-size:.95rem;color:#555}
+    audio{width:100%;margin:.5rem 0}
+    .seg{margin:.5rem 0;padding:.6rem;border-left:4px solid var(--rosa);background:#fff;border-radius:8px}
+    .seg .stamp{font-size:.85rem;font-weight:600;color:var(--morado-dark)}
+    .seg .who{color:var(--morado)}
+    footer{text-align:center;font-size:.9rem;color:#555;padding:2rem 1rem;margin-top:2rem;border-top:1px solid var(--border)}
+  </style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">Repositorio feminista de experiencias</div>
+    <nav>
+      <a href="#" aria-current="page">Inicio</a>
+      <a href="#">Entrevistas</a>
+      <a href="#">Archivo</a>
+      <a href="#">Metodología</a>
+      <a href="#">Créditos</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Experiencias de sociólogas en Chile</h1>
+  <p>Un repositorio feminista y juvenil que visibiliza las trayectorias y memorias de mujeres sociólogas en tiempos de dictadura y democracia. Paletas moradas, voces vivas y letras modernas para narrar la historia desde nosotras.</p>
+</section>
+
+<div class="tabs">
+  <div class="tab active">Entrevista 1</div>
+  <div class="tab">Entrevista 2</div>
+  <div class="tab">Entrevista 3</div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Entrevista 1 — Iniciales</h2>
+    <p>Ingreso a sociología, militancia, redes y trabajo en dictadura. Transcripción íntegra y anotada.</p>
+    <audio controls>
+      <source src="assets/audio/entrevista1.mp3" type="audio/mpeg" />
+    </audio>
+    <div class="seg">
+      <div class="stamp">[00:00:05] <span class="who">E:</span></div>
+      <p>¿Podrías contarme sobre tu decisión de estudiar sociología?</p>
+    </div>
+    <div class="seg">
+      <div class="stamp">[00:03:42] <span class="who">I:</span></div>
+      <p>Empecé a interesarme en el liceo, por una profesora que…</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2025 · Repositorio de experiencias de sociólogas en Chile · Feminista, juvenil y morado 💜
+</footer>
+</body>
+</html>
